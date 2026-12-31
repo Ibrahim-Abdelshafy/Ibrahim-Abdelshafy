@@ -1,22 +1,18 @@
 # Ibrahim Abdelshafy
 
-🎓 Computer Science Student (Year 2)  
-💻 Currently focused on:
-- HTML
-- CSS
-- JavaScript
-- Building interactive web projects
+Second-year computer science student focused on building interactive web projects. I'm learning HTML, CSS and JavaScript, with a goal of developing real-world web applications and moving into freelance web development.
 
-🎯 Goal:
-Develop real-world web applications and transition into freelance web development.
+## Technologies
 
----
+C++ · HTML · CSS · JavaScript
 
-## 🛠 Tech Stack
-- C++
-- HTML & CSS
+## Selected projects
 
----
+[Ironforge](https://github.com/Ibrahim-Abdelshafy/ironforge) — A fitness studio landing page built with HTML and CSS.
+
+[Bank management system](https://github.com/Ibrahim-Abdelshafy/bank-management-system-cpp) — A console-based C++ project using object-oriented programming.
+
+[Supermarket OOP System](https://github.com/Ibrahim-Abdelshafy/Supermarket-OOP-System) — A supermarket application built with C++ and object-oriented programming.
 
 ## 📫 Contact
 Email: ibrahim.abdelshafyy@gmail.com

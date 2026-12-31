@@ -14,5 +14,7 @@ C++ · HTML · CSS · JavaScript
 
 [Supermarket OOP System](https://github.com/Ibrahim-Abdelshafy/Supermarket-OOP-System) — A supermarket application built with C++ and object-oriented programming.
 
+[LifeSync Organizer](https://github.com/Ibrahim-Abdelshafy/LifeSync-Organizer) — A C++ console organizer for tasks, events, and notes using data structures.
+
 ## 📫 Contact
 Email: ibrahim.abdelshafyy@gmail.com

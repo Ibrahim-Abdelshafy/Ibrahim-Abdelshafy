@@ -1,6 +1,6 @@
 # Ibrahim Abdelshafy
 
-I'm a second-year computer science student building web projects and C++ applications. I'm learning HTML, CSS and JavaScript, with a goal of creating real-world web applications and moving into freelance web development.
+I'm a second-year computer science student building C++ applications. I'm learning HTML, CSS, and JavaScript to understand frontend development, while my main goal is backend development.
 
 ## Technologies
 
